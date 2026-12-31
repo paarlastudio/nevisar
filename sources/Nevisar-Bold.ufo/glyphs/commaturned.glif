@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturned" format="2">
+  <outline>
+    <contour>
+      <point x="124" y="1427" type="curve"/>
+      <point x="31" y="1485" type="line"/>
+      <point x="-13" y="1455"/>
+      <point x="-74" y="1414"/>
+      <point x="-105" y="1372" type="curve"/>
+      <point x="-106" y="1330"/>
+      <point x="-132" y="1253"/>
+      <point x="-139" y="1203" type="curve"/>
+      <point x="103" y="1191" type="line"/>
+      <point x="102" y="1237"/>
+      <point x="96" y="1286"/>
+      <point x="89" y="1332" type="curve"/>
+      <point x="102" y="1363"/>
+      <point x="114" y="1396"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,12 @@
+*~
+venv
+__pycache__
+*.pyc
+build.stamp
+out
+master_ufo
+instance_ufos
+.ninja_log
+build.ninja
+.DS_Store
+Thumbs.db

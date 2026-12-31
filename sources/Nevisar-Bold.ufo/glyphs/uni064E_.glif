@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni064E" format="2">
+  <unicode hex="064E"/>
+  <anchor x="0" y="-40" name="_aboveAr"/>
+  <anchor x="0" y="274" name="aboveAr"/>
+  <outline>
+    <contour>
+      <point x="-174" y="-39" type="curve"/>
+      <point x="-148" y="-40"/>
+      <point x="212" y="73"/>
+      <point x="223" y="85" type="curve"/>
+      <point x="223" y="96"/>
+      <point x="179" y="206"/>
+      <point x="171" y="214" type="curve"/>
+      <point x="148" y="214"/>
+      <point x="-206" y="90"/>
+      <point x="-221" y="76" type="curve"/>
+      <point x="-221" y="66"/>
+      <point x="-182" y="-31"/>
+    </contour>
+  </outline>
+</glyph>

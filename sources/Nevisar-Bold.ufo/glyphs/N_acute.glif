@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Nacute" format="2">
+  <advance width="1474"/>
+  <unicode hex="0143"/>
+  <anchor x="737" y="1805" name="top"/>
+  <anchor x="737" y="0" name="bottom"/>
+  <outline>
+    <component base="N"/>
+    <component base="acutecomb" xOffset="737" yOffset="350"/>
+  </outline>
+</glyph>

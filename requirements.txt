@@ -1,0 +1,6 @@
+fontmake>=3.9.0
+gftools>=0.9.54
+ufoLib2
+numpy
+scipy
+shapely

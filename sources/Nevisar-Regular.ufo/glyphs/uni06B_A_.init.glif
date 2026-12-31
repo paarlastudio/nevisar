@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06BA.init" format="2">
+  <advance width="477"/>
+  <anchor x="173" y="843" name="aboveAr"/>
+  <anchor x="173" y="-82" name="belowAr"/>
+  <outline>
+    <contour>
+      <point x="-18" y="173" type="curve"/>
+      <point x="-18" y="0" type="line"/>
+      <point x="171" y="-2"/>
+      <point x="328" y="104"/>
+      <point x="359" y="297" type="curve" smooth="yes"/>
+      <point x="370" y="365"/>
+      <point x="364" y="477"/>
+      <point x="364" y="550" type="curve" smooth="yes"/>
+      <point x="364" y="714" type="line" smooth="yes"/>
+      <point x="364" y="728"/>
+      <point x="369" y="761"/>
+      <point x="351" y="761" type="curve"/>
+      <point x="192" y="720" type="line"/>
+      <point x="176" y="706"/>
+      <point x="182" y="702"/>
+      <point x="182" y="678" type="curve" smooth="yes"/>
+      <point x="182" y="459" type="line" smooth="yes"/>
+      <point x="182" y="419"/>
+      <point x="185" y="359"/>
+      <point x="179" y="322" type="curve" smooth="yes"/>
+      <point x="161" y="216"/>
+      <point x="83" y="171"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni064D" format="2">
+  <unicode hex="064D"/>
+  <anchor x="0" y="447" name="_belowAr"/>
+  <anchor x="0" y="-99" name="belowAr"/>
+  <outline>
+    <contour>
+      <point x="-174" y="-39" type="curve"/>
+      <point x="-148" y="-40"/>
+      <point x="212" y="73"/>
+      <point x="223" y="85" type="curve"/>
+      <point x="223" y="96"/>
+      <point x="179" y="206"/>
+      <point x="171" y="214" type="curve"/>
+      <point x="148" y="214"/>
+      <point x="-206" y="90"/>
+      <point x="-221" y="76" type="curve"/>
+      <point x="-221" y="66"/>
+      <point x="-182" y="-31"/>
+    </contour>
+    <contour>
+      <point x="-174" y="193" type="curve"/>
+      <point x="-148" y="192"/>
+      <point x="212" y="305"/>
+      <point x="223" y="317" type="curve"/>
+      <point x="223" y="328"/>
+      <point x="179" y="437"/>
+      <point x="172" y="446" type="curve"/>
+      <point x="153" y="447"/>
+      <point x="-206" y="323"/>
+      <point x="-221" y="308" type="curve"/>
+      <point x="-221" y="297"/>
+      <point x="-182" y="201"/>
+    </contour>
+  </outline>
+</glyph>

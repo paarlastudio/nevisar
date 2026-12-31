@@ -1,0 +1,12 @@
+# Build settings for gftools builder. Paths are relative to this folder.
+sources:
+  - Nevisar-Regular.ufo
+  - Nevisar-Bold.ufo
+familyName: "Nevisar"
+buildVariable: false
+buildStatic: true
+buildTTF: true
+buildOTF: true
+buildWebfont: true
+# Not autohinted: ttfautohint has no rules for this kind of Arabic drawing.
+autohintTTF: false
