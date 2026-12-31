@@ -17,8 +17,9 @@ sources: venv/touchfile
 	. venv/bin/activate; python3 sources/drawing/make_ufo.py
 
 test:
-	mkdir -p out/fontspector
-	fontspector --profile googlefonts -l warn --full-lists --succinct --html out/fontspector/report.html --ghmarkdown out/fontspector/report.md fonts/ttf/*.ttf
+	mkdir -p out/fontspector out/nevisar
+	cp fonts/ttf/*.ttf out/nevisar/     # the folder name Google Fonts uses for the family
+	fontspector --profile googlefonts -l warn --full-lists --succinct --html out/fontspector/report.html --ghmarkdown out/fontspector/report.md out/nevisar/*.ttf
 
 clean:
 	rm -rf venv out
